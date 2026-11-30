@@ -1,4 +1,4 @@
 FROM almalinux:9
-LABEL trainer="sivakumar" \
+LABLE trainer="sivakumar" \
       courese="docker" \
       duration="10hrs" \
