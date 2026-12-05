@@ -6,4 +6,4 @@ ARG course="docker" \
 # ENV course= ${course} \
 #     trainer= ${trainer} \
 #     duration= ${duration} \
-RUN echo "course is: ${course}", duration is: ${duration}, trainer is: ${trainer}, version is: ${version}"
+RUN echo "course is: ${course}, duration is: ${duration}, trainer is: ${trainer}, version is: ${version}"
