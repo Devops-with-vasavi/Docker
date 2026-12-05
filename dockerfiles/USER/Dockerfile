@@ -1,6 +1,6 @@
 FROM almalinux:9
-# RUN useradd roboshop
+RUN useradd roboshop
 RUN dnf install nginx -y
 
-# USER roboshop
+USER roboshop
 CMD ["sleep", "100"]
